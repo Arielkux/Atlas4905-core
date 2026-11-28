@@ -1,0 +1,1 @@
+import {MapContainer,TileLayer,Circle} from 'react-leaflet';import 'leaflet/dist/leaflet.css';export default function App(){return <div><h1>ATLAS 4905</h1><MapContainer center={[-34.84,-58.46]} zoom={12} style={{height:'80vh'}}><TileLayer url='https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png'/><Circle center={[-34.84,-58.46]} radius={1800}/></MapContainer></div>}
